@@ -6,3 +6,4 @@
 * https://hackernoon.com/how-i-rediscovered-my-love-for-javascript-after-throwing-90-of-it-in-the-trash-f1baed075d1b (practical evolution towards functional programming)
 * http://ramdajs.com/docs/# (helper functions)
 * Online IDE (https://stackblitz.com/)
+* There are only two hard things in Computer Science: cache invalidation and naming things. -- Phil Karlton
