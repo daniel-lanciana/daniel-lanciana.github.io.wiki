@@ -5,3 +5,4 @@
 * http://www.vincecampanale.com/blog/2017/06/22/const-or-let/ (use const or let, never var)
 * https://hackernoon.com/how-i-rediscovered-my-love-for-javascript-after-throwing-90-of-it-in-the-trash-f1baed075d1b (practical evolution towards functional programming)
 * http://ramdajs.com/docs/# (helper functions)
+* Online IDE (https://stackblitz.com/)
