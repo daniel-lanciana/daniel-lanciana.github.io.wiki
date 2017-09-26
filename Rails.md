@@ -7,3 +7,4 @@
 * http://ramdajs.com/docs/# (helper functions)
 * Online IDE (https://stackblitz.com/)
 * There are only two hard things in Computer Science: cache invalidation and naming things. -- Phil Karlton
+* http://awesome-ruby.com/ (list of gems)
